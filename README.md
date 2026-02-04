@@ -173,7 +173,7 @@ Zakleszczenie może wystąpić, gdy zostaną spełnione jednocześnie cztery war
 
 - Brak wywłaszczeń (zasobu nie można odebrać procesowi siłą).
 
-- Czekanie cykliczne (zamknięty łańcuch procesów oczekujących na siebie nawzajem) - nie występuje przy
+- Czekanie cykliczne (zamknięty łańcuch procesów oczekujących na siebie nawzajem) - nie występuje przy konkretnej kolejności odczytu zasobów
 
 Zasoby systemu:
 
